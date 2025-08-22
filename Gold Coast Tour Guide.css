@@ -1,0 +1,864 @@
+body, html {
+	margin: 0;
+	padding: 0;
+	height: auto;
+	min-height: 100%;
+}
+
+
+.navbar-top {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	background-color: rgb(255,255,255);
+	padding: 10px 20px;
+	width: 100%;
+	box-sizing: border-box;
+	font-family: 'Playfair Display', serif;
+	
+}
+
+.nav-center h1 {
+	margin: 0;
+	font-size: 24px;
+	color: #e1bf89;
+	font-family: 'Playfair Display', serif;
+}
+
+.nav-right {
+	flex: 1;
+	text-align: right;
+}
+
+.nav-right input {
+	width: 150px;
+	padding: 5px;
+	border: 1px solid #ccc;
+	border-radius: 4px;
+}
+
+.nav-right button {
+	padding: 5px 10px;
+	border: none;
+	background-color: rgb(123,167,214);
+	color: white;
+	border-radius: 4px;
+	cursor: pointer;
+}
+
+
+	.navbar-bottom {
+		text-align: center;
+		padding: 10px 0;
+		background-color: white;
+		font-family: 'Playfair Display', serif;
+	}
+	
+.navbar-bottom a {
+	text-decoration: none;
+	color: #e1bf89;
+	margin: 0 15px;
+	font-weight: bold;
+}
+
+
+.nav-right input {
+	padding: 5px;
+	border: 1px solid #ccc;
+	border-radius:4px;
+}
+.nav-right button {
+	padding: 5px 10px;
+	border: none;
+	background-color: rgb(123,167,214);
+	color: white;
+	border-radius: 4px;
+	cursor: pointer;
+}
+.nav-right button:hover {
+	background-color: #005fa3;
+}
+
+.nav-left {
+  flex: 1; 
+}
+
+
+
+.nav-right {
+  flex: 1;
+  text-align: right;
+}
+.nav-right input {
+  width: 150px; 
+}
+
+
+.logo {
+	height: 55px;
+	width: auto;
+}
+hr {
+	border: none;
+	height: 1px;
+	background-color: rgb(123,167,214);
+	}
+
+
+.layout-container {
+	display: grid;
+    grid-template-columns: 250px 1fr;
+    gap: 80px;
+    padding: 10px;
+	display: flex;
+	align-items: flex-start; 
+  
+}
+
+.sidebar {
+    background-color: white;
+    padding: 10px;
+	margin-top: 20px;
+
+}
+
+.sidebar input,
+.sidebar textarea,
+.sidebar button {
+    width: 120%;
+    padding: 8px;
+    margin-bottom: 8px;
+    box-sizing: border-box;
+}
+
+.sidebar button {
+    background-color: rgb(123,167,214);
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+.main-content {
+    display: flex;
+    flex-direction: column;
+}
+
+.main-content h2 {
+    text-align: center;
+    margin-bottom: 10px;
+}
+
+.main-img {
+   width: 90%;
+   height: 800px;
+   display: block;
+  margin-left: 70px;
+}
+
+.extra-content {
+    background-color: white;
+    border-top: 1px solid #fff;
+    padding: 10px;
+	margin-left: 50px;
+	width:90%;
+}
+
+h2{
+	color: rgb(123,167,214);
+	font-family: 'Playfair Display', serif;
+	
+}
+
+h3 {
+	color: rgb(123,167,214);
+	font-family: 'Playfair Display', serif;
+	margin-left:125px;
+}
+
+h4 {
+	color: #e1bf89;
+	font-size: 25px;
+	margin-left: 17px;
+	font: arial;
+	font-family: 'Playfair Display', serif;
+}
+
+p {
+	margin-left: 20px;
+	color: #e1bf89;
+	font-size: 20px;
+	font: arial;
+}
+
+
+
+.sidebar input[type="text"],
+.sidebar input[type="email"],
+.sidebar textarea {
+    font-family:sans-serif;
+    font-size: 14px;
+    color: #e1bf89);
+	
+	
+}
+footer {
+  padding: 20px;
+  border-top: 1px solid rgb(123,167,214);
+  font-family: Arial, sans-serif;
+  color: #444;
+  margin-top: 100px;
+  font-family: 'Playfair Display', serif;
+}
+
+.footer-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+.footer-links, .footer-socials {
+  display: flex;
+  gap: 15px;
+  margin-left: -17px;
+}
+
+.footer-links a, 
+.footer-socials a,
+.footer-bottom a {
+  text-decoration: none;
+  color: rgb(123,167,214);
+}
+
+footer-logo {
+	size: 30px
+}
+
+
+.footer-bottom {
+  margin-top: 15px;
+  text-align: center;
+  font-size: 14px;
+  color: #777;
+}
+
+.footer-socials a {
+  font-size: 20px;
+  color: #e1bf89;
+  margin: 0 10px;
+}
+
+.footer-socials a:hover {
+  color: rgb(123,167,214); 
+}
+
+h5 {
+	font-size: 17px;
+	color: #e1bf89;
+	font-family: 'Playfair Display', serif;
+	margin-left: 70px;
+}
+
+.attractions {
+	display: flex;
+	flex-direction: column;
+	gap: 120px; 
+}
+
+.wetnwild, .movieworld, .seaworld, .skypoint, .padlockd {
+	display: flex;
+	align-items: flex-start;
+	justify-content: flex-start;
+	gap: 20px;
+	max-width: 97%;
+	margin: 75px auto 0;
+
+}
+
+.wetnwild-img, .seaworld-img, .padlockd-img {
+	
+	max-width: 600px;
+	display: block;
+	height: auto;
+	border-radius: 5px;
+	cursor: pointer;
+	transition: transform 0.2s;
+	border: 4px solid rgb(123,167,214);
+	
+	
+}
+
+.wetnwild-img:hover,
+ .movieworld-img:hover,
+.seaworld-img:hover,
+.skypoint-img:hover
+.padlockd-img:hover {
+	transform: scale(1.05);
+}
+	
+	.wetnwild a, 
+.movieworld a,
+.seaworld a,
+.skypoint a,
+.padlockd a{
+		display: inline-block;
+		flex: 0 0 auto;
+		
+	}
+	
+	.wetnwild-header,
+	.seaworld-header,
+	.padlockd-header {
+	font-size: 28px;
+	font-weight: bold;
+	margin-top: 5px;
+	margin-left: 10px;
+	
+	}
+	
+	.wetnwild-header a,
+	.seaworld-header a,
+	.padlockd-header a{
+		color: #e1bf89;
+		text-decoration: none;
+		font-family: 'Playfair Display', serif;
+	}
+	
+	.wetnwild-header a:hover, 
+	.seaworld-header a:hover,
+	.movieworld-header a:hover, 
+	.skypoint-header a:hover,
+.padlockd-header a:hover	{
+		color: rgb(123,167,214);
+		text-decoration: underline;
+	}
+	.wetnwildp,
+	.movieworldp,
+	.seaworldp,
+    .skypointp
+.padlockdp	{ 
+	max-width: 90%;
+	color: #e1bf89;
+	}
+	
+
+
+.movieworld,
+.skypoint{
+	display: flex;
+	justify-content: flex-end;
+	align-items: flex-start;
+	gap: 20px;
+	max-width: 97%;
+	margin-right: 30px;
+}
+	
+	.movieworld-img, .skypoint-img {
+	max-width: 600px;
+	display: block;
+	height: auto;
+	border-radius: 5px;
+	cursor: pointer;
+	transition: transform 0.2s;
+	border: 4px solid rgb(123,167,214);
+	}
+	
+	.movieworld-header, .skypoint-header {
+	font-size: 28px;
+	font-weight: bold;
+	margin-left: 20px;
+	font-family: 'Playfair Display', serif;
+	
+	}
+	
+	.movieworld-header a, .skypoint-header a {
+		color: #e1bf89;
+		text-decoration: none;
+		
+	
+	}
+	
+	
+
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 20px;
+  color: #333;
+}
+
+.attractions-intro {
+  text-align: center;
+  margin-top: 50px;
+}
+
+.attractions-intro h2 {
+  font-size: 2.2rem;
+  font-style: italic;
+  margin-bottom: 10px;
+}
+
+.attractions-intro p {
+  max-width: 600px;
+  margin: 0 auto 30px auto;
+  color: #555;
+}
+
+
+.card-container {
+  display: flex;
+  flex-wrap: wrap;         
+  justify-content: center;  
+  align-items: stretch;     
+  gap: 45px;               
+  max-width: 1200px;       
+  margin: 0 auto;           
+  margin-top: 175px;
+}
+
+.card {
+  flex: 1 1 350px;          
+  max-width: 380px;         
+  min-height: 500px;        
+  display: flex;
+  flex-direction: column;
+  border: 2px solid #e1bf89;   
+  border-radius: 12px;     
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1); 
+  overflow: hidden;          
+  transition: transform 0.2s, box-shadow 0.2s;
+  margin-top: -150px;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+}
+
+.card-img {
+  background: #ddd url("https://via.placeholder.com/380x250") center/cover no-repeat;
+  height: 450px;
+width: 100%;
+object-fit:cover;
+border-bottom: 1px solid #ccc;  
+}
+
+.card-content {
+  flex: 1;
+  padding: 25px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+
+.category {
+  font-size: 1rem;
+  color: #777;
+}
+
+.card h3 {
+  font-size: 1.5rem;
+  margin: 15px 0;
+}
+
+.card p {
+  font-size: 1rem;
+  color:  #e1bf89;
+  line-height: 1.6;
+  margin-bottom: 20px;
+  flex-grow: 1;
+}
+
+.read-more {
+  text-decoration: none;
+  color: rgb(123,167,214);
+  font-weight: bold;
+  font-size: 1rem;
+  font-family: 'Playfair Display', serif;
+}
+
+.attractions-header {
+	color:rgb(123,167,214);
+	font-size: 32px;
+	font-weight: none;
+	font-family: 'Playfair Display', serif;
+	margin-bottom: 50px;
+	margin-left: 550px;
+}
+
+.attraction-header {
+	color:rgb(123,167,214);
+	font-size: 32px;
+	font-weight: none;
+	font-family: 'Playfair Display', serif;
+	text-align: center;
+}
+
+.section-header {
+	
+color:  #e1bf89;
+font-family: 'Playfair Display', serif;
+
+}
+
+.card-header, 
+.card-header2 {
+	color:  #e1bf89;
+font-family: 'Playfair Display', serif;
+text-align: center; 
+margin-top:250px;
+
+}
+
+
+
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+}
+
+.beaches {
+  text-align: center;
+  margin-top: 30px;
+}
+
+.beaches h2 {
+  font-size: 2rem;
+  font-style: italic;
+  margin-bottom: 30px;
+}
+
+.beach-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 30px;
+  row-gap: 80px;
+  max-width: 1200px;
+  width: 100%;
+}
+
+.beach-card {
+	width: 575px;
+	height:auto;
+	background-color: #ffff;
+	border: 2px solid: #7ba7d6;
+	border-radius: 15px;
+	display: block;
+	text-decoration: none;
+	flex-direction: column;
+	align-items: center;
+}
+
+
+
+.beach-card img {
+	width: 575px;
+  height: 400px;
+  background-color: #d9d9d9;
+  border: 2px solid #7ba7d6;
+  border-radius: 15px;
+  display: block;
+  align-items: center;
+  justify-content: center;
+	
+}
+
+
+.beach-card .caption {
+  width: 575px;
+  height: 175px;
+  border: 1px solid #fff;
+  margin-top: 5px;
+  background-color: #fff;
+}
+
+.beach-title {
+  font-size: 1.4rem;
+  margin-bottom: 10px;
+  color: #e1bf89;
+  text-align: center;
+}
+
+.beach-text {
+  margin-top: 10px;
+  font-size: 1.2rem;
+  color: #e1bf89;
+}
+
+.surfers, .palm {
+	font-size: 1.4rem;
+  margin-bottom: 10px;
+  color: #e1bf89;
+  margin-left: 0px;
+}
+
+
+.burleigh,
+.tallebudgera {
+	font-size: 1.4rem;
+  margin-bottom: 10px;
+  color: #e1bf89;
+  margin-right: 70px;
+}
+
+
+.currumbin,
+.tamborine,
+.scuba,
+.springbrook,
+.observatory {
+    display: flex;
+    align-items: flex-start;
+    justify-content: flex-start;
+    gap: 20px;
+    max-width: 97%;
+    margin: 75px auto 0;
+}
+
+.currumbin-img,
+.scuba-img,
+.observatory-img {
+    max-width: 550px;
+    display: block;
+    height: auto;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: transform 0.2s;
+    border: 4px solid  #e1bf89;
+}
+
+
+.tamborine-img,
+.springbrook-img {
+    max-width: 550px;
+    display: block;
+    height: auto;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: transform 0.2s;
+    border: 4px solid  #e1bf89;
+}
+
+
+.currumbin-img:hover,
+.tamborine-img:hover,
+.scuba-img:hover,
+.springbrook-img:hover,
+.observatory-img:hover {
+    transform: scale(1.05);
+}
+
+
+.currumbin a,
+.tamborine a,
+.scuba a,
+.springbrook a,
+.observatory a {
+    display: inline-block;
+    flex: 0 0 auto;
+}
+
+
+.currumbin-header,
+.tamborine-header,
+.scuba-header,
+.springbrook-header,
+.observatory-header {
+    font-size: 28px;
+    font-weight: bold;
+    margin-top: 5px;
+    margin-left: 20px;
+    font-family: 'Playfair Display', serif;
+}
+
+
+.currumbin-header a,
+.tamborine-header a,
+.scuba-header a,
+.springbrook-header a,
+.observatory-header a {
+    color: #e1bf89;
+    text-decoration: none;
+}
+
+.currumbin-header a:hover,
+.tamborine-header a:hover,
+.scuba-header a:hover,
+.springbrook-header a:hover,
+.observatory-header a:hover {
+    color: rgb(123,167,214);
+    text-decoration: underline;
+}
+
+
+.currumbinp,
+.tamborinep,
+.scubap,
+.springbrookp,
+.observatoryp {
+    max-width: 90%;
+    color: #e1bf89;
+}
+
+
+.tamborine,
+.springbrook {
+    justify-content: flex-end;
+    margin-right: 30px;
+}
+
+.sidebar {
+  flex: 0 0 300px;  
+}
+
+
+
+#beach-map {
+  height: 700px;  
+  width: 120%;
+  margin-bottom: 15px;
+  border-radius: 10px;
+  overflow: hidden;
+  margin: 10px 0px;
+  
+  
+}
+#homepage-map,
+#wildlife-map,
+#themeparks-map,
+#accommodations-map,
+#dining-map {
+	height: 700px;  
+	width: 120%;
+	margin-bottom: 15px;
+	border-radius: 10px;
+	overflow: hidden;
+	margin: 10px 0px;
+}
+
+.accommodations-layout,
+.dining-layout,
+.map-layout {
+    
+    grid-template-columns: 250px 1fr;
+    gap: 80px;
+    padding: 10px;
+	display: flex;
+	align-items: flex-start; 
+  
+}
+
+.attractions-layout {
+	grid-template-columns: 250px 1fr;
+    gap: 80px;
+    padding: 10px;
+	display: flex;
+	align-items: flex-start; 
+	
+  
+}
+
+
+.main-beach {
+  flex: 1;
+  display: flex;
+  justify-content: center; 
+}
+.beach-layout {
+
+  display: flex;
+  align-items: flex-start;
+  gap: 80px;
+}
+
+
+.accommodations,
+.accommodations-reverse {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 50px;
+  margin: 0 auto 150px auto; 
+  max-width: 1200px; 
+  width: 100%; 
+}
+
+.accommodations-reverse {
+  flex-direction: row-reverse;
+}
+
+.accommodations-text {
+  flex: 1.4;
+}
+
+.accommodations-text h2 {
+  font-size: 1.8rem;
+  font-weight: bold;
+  margin-bottom: 15px;
+   color:  #e1bf89;
+}
+
+.accommodations-text p {
+  margin-bottom: 20px;
+  color: #e1bf89;
+}
+
+.buttons {
+  display: flex;
+  gap: 10px;
+  justify-content: flex-start;
+  margin-left: 30px;
+}
+
+.btn {
+  padding: 10px 18px;
+  border: 2px solid: #7ba7d6;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.btn-primary {
+  background: #333;
+  color: #fff;
+}
+
+.btn-secondary {
+  background: #fff;
+  color: #333;
+}
+
+.accommodations-images {
+  flex: 1;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  grid-template-rows: auto auto;
+  gap: 0; 
+  border: 3px solid #7ba7d6;
+  border-radius: 5px;
+}
+
+.accommodations-images img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.accommodations-images .large {
+  grid-column: 1 / 3; 
+}
+
+.main-accommodations {
+	width: 110%;
+}
+
+a.btn {
+	text-decoration: none;
+	display: inline-block;
+	color: #fff;
+	background-color:  #7ba7d6;
+	border-color:  #7ba7d6;
+	
+}
